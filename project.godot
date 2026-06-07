@@ -27,7 +27,11 @@ ECS="*uid://dfqwl5njvdnmq"
 
 window/size/viewport_width=1280
 window/size/viewport_height=720
-window/stretch/mode="canvas_items"
+window/size/window_width_override=1920
+window/size/window_height_override=1080
+window/stretch/mode="viewport"
+window/stretch/aspect="keep"
+window/stretch/scale_mode="integer"
 
 [editor_plugins]
 
@@ -36,3 +40,6 @@ enabled=PackedStringArray("res://addons/gecs/plugin.cfg", "res://addons/gdUnit4/
 [rendering]
 
 renderer/rendering_method="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0
+2d/snap_2d_transforms_to_pixel=true
+2d/snap_2d_vertices_to_pixel=true

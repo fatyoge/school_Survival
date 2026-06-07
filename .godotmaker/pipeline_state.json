@@ -1,10 +1,12 @@
 {
   "status": "in_progress",
-  "currentState": "scaffold",
+  "currentState": "gdd",
   "iteration": 0,
   "buildAttempts": 0,
   "startedAt": "2026-06-06T06:09:07.689Z",
-  "updatedAt": "2026-06-07T09:18:12.961Z",
-  "completedStates": {},
+  "updatedAt": "2026-06-07T09:54:08.446Z",
+  "completedStates": {
+    "scaffold": "2026-06-07T09:54:08.446Z"
+  },
   "evaluations": []
 }

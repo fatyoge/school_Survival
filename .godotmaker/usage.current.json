@@ -1,12 +1,24 @@
 {
   "schemaVersion": 1,
-  "ownerPid": 67848,
-  "updatedAt": "2026-06-07T09:18:12.981Z",
+  "ownerPid": 8636,
+  "updatedAt": "2026-06-07T09:54:08.449Z",
   "run": {
-    "startedAt": "2026-06-07T09:18:12.974Z",
-    "durationMs": 0,
+    "startedAt": "2026-06-07T09:54:08.433Z",
+    "durationMs": 5.421200000000681,
     "states": {
       "scaffold": {
+        "durationMs": 5.421200000000681,
+        "totals": {
+          "perModel": {},
+          "totalInputTokens": 0,
+          "totalOutputTokens": 0,
+          "totalCacheCreationTokens": 0,
+          "totalCacheReadTokens": 0
+        },
+        "subagentCount": 0,
+        "compactionCount": 0
+      },
+      "gdd": {
         "durationMs": 0,
         "totals": {
           "perModel": {},
