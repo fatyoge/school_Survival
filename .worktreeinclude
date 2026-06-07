@@ -1,0 +1,8 @@
+# Carry-over rules for sub-agent worktrees (gitignore syntax).
+# Sub-agents dispatched with isolation: "worktree" need .claude/
+# (godotmaker.yaml + skills/ + agents/) in their fresh checkout.
+# See https://code.claude.com/docs/en/worktrees.
+# Managed by tools/publish.py — your additions are preserved.
+
+.claude/
+!.claude/worktrees/

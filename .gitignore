@@ -1,0 +1,28 @@
+# Godot
+.godot/
+*.import
+export_presets.cfg
+reports/
+
+# GodotMaker tooling
+.claude/
+.godotmaker/state.json
+.godotmaker/metrics.jsonl
+.godotmaker/metrics_current.jsonl
+.godotmaker/traces/
+.godotmaker/applied_migrations.json
+
+# Build artifacts
+*.translation
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+*.swp
+*~
