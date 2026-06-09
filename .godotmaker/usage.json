@@ -1,0 +1,54 @@
+{
+  "lifetime": {
+    "perModel": {},
+    "totalInputTokens": 0,
+    "totalOutputTokens": 0,
+    "totalCacheCreationTokens": 0,
+    "totalCacheReadTokens": 0,
+    "durationMs": 5.421200000000681,
+    "runCount": 1
+  },
+  "recentRuns": [
+    {
+      "startedAt": "2026-06-07T09:54:08.433Z",
+      "endedAt": "2026-06-07T09:54:08.438Z",
+      "durationMs": 5.421200000000681,
+      "totals": {
+        "perModel": {},
+        "totalInputTokens": 0,
+        "totalOutputTokens": 0,
+        "totalCacheCreationTokens": 0,
+        "totalCacheReadTokens": 0
+      },
+      "finalState": "gdd",
+      "states": {
+        "scaffold": {
+          "durationMs": 5.421200000000681,
+          "totals": {
+            "perModel": {},
+            "totalInputTokens": 0,
+            "totalOutputTokens": 0,
+            "totalCacheCreationTokens": 0,
+            "totalCacheReadTokens": 0
+          },
+          "subagentCount": 0,
+          "compactionCount": 0
+        },
+        "gdd": {
+          "durationMs": 0,
+          "totals": {
+            "perModel": {},
+            "totalInputTokens": 0,
+            "totalOutputTokens": 0,
+            "totalCacheCreationTokens": 0,
+            "totalCacheReadTokens": 0
+          },
+          "subagentCount": 0,
+          "compactionCount": 0
+        }
+      },
+      "subagentCount": 0,
+      "compactionCount": 0
+    }
+  ]
+}

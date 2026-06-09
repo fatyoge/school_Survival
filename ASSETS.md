@@ -47,18 +47,18 @@ Visual prompt language lives in `STYLE.md`.
 | 24 | v0.1.0 | ui_button | UI | 128x48 | Pixel art, menu button background, dark with bright border, normal/hover/pressed states (3 frames) | assets/ui/button.png | MISSING |
 | 25 | v0.1.0 | ui_title_bg | background | 1280x720 | Pixel art, title screen background, dark eerie school exterior at dusk, silhouettes, mysterious atmosphere, muted colors with single bright window light | assets/ui/title_bg.png | MISSING |
 | 26 | v0.1.0 | player_backpack | overlay | 32x48 | Pixel art, backpack worn on player back, visible when equipped, matches backpack item style, attaches to player sprite | assets/sprites/player_backpack.png | MISSING |
-| 27 | v0.1.0 | sfx_pickup | sfx | 0.5s | Short cheerful "ding" sound, item pickup feedback | assets/audio/pickup.wav | MISSING |
-| 28 | v0.1.0 | sfx_inventory_open | sfx | 0.3s | Paper/page flip sound, inventory open | assets/audio/inventory_open.wav | MISSING |
-| 29 | v0.1.0 | sfx_inventory_close | sfx | 0.3s | Paper/page flip sound, inventory close | assets/audio/inventory_close.wav | MISSING |
-| 30 | v0.1.0 | sfx_eat | sfx | 0.5s | Eating/chewing sound, food consumption | assets/audio/eat.wav | MISSING |
-| 31 | v0.1.0 | sfx_drink | sfx | 0.5s | Drinking/slurping sound, beverage consumption | assets/audio/drink.wav | MISSING |
-| 32 | v0.1.0 | sfx_dialogue_popup | sfx | 0.2s | Short popup sound, dialogue box appear | assets/audio/dialogue_popup.wav | MISSING |
-| 33 | v0.1.0 | sfx_heartbeat | sfx | 1.0s loop | Low frequency heartbeat, pressure warning at >90% | assets/audio/heartbeat.wav | MISSING |
-| 34 | v0.1.0 | sfx_death | sfx | 2.0s | Sudden scream/distorted noise followed by silence, instant-death plot trigger | assets/audio/death.wav | MISSING |
-| 35 | v0.1.0 | sfx_level_up | sfx | 1.5s | Cheerful celebratory sound, skill level up | assets/audio/level_up.wav | MISSING |
-| 36 | v0.1.0 | sfx_ui_click | sfx | 0.1s | Short click sound, UI button press | assets/audio/ui_click.wav | MISSING |
-| 37 | v0.1.0 | sfx_stomach | sfx | 1.0s loop | Stomach growling, hunger warning at <10% | assets/audio/stomach.wav | MISSING |
-| 38 | v0.1.0 | sfx_footstep | sfx | 0.2s | Light footstep, different variants for indoor/outdoor | assets/audio/footstep.wav | MISSING |
+| 27 | v0.1.0 | sfx_pickup | sfx | 0.5s | Short cheerful "ding" sound, item pickup feedback | assets/audio/pickup.wav | deferred |
+| 28 | v0.1.0 | sfx_inventory_open | sfx | 0.3s | Paper/page flip sound, inventory open | assets/audio/inventory_open.wav | deferred |
+| 29 | v0.1.0 | sfx_inventory_close | sfx | 0.3s | Paper/page flip sound, inventory close | assets/audio/inventory_close.wav | deferred |
+| 30 | v0.1.0 | sfx_eat | sfx | 0.5s | Eating/chewing sound, food consumption | assets/audio/eat.wav | deferred |
+| 31 | v0.1.0 | sfx_drink | sfx | 0.5s | Drinking/slurping sound, beverage consumption | assets/audio/drink.wav | deferred |
+| 32 | v0.1.0 | sfx_dialogue_popup | sfx | 0.2s | Short popup sound, dialogue box appear | assets/audio/dialogue_popup.wav | deferred |
+| 33 | v0.1.0 | sfx_heartbeat | sfx | 1.0s loop | Low frequency heartbeat, pressure warning at >90% | assets/audio/heartbeat.wav | deferred |
+| 34 | v0.1.0 | sfx_death | sfx | 2.0s | Sudden scream/distorted noise followed by silence, instant-death plot trigger | assets/audio/death.wav | deferred |
+| 35 | v0.1.0 | sfx_level_up | sfx | 1.5s | Cheerful celebratory sound, skill level up | assets/audio/level_up.wav | deferred |
+| 36 | v0.1.0 | sfx_ui_click | sfx | 0.1s | Short click sound, UI button press | assets/audio/ui_click.wav | deferred |
+| 37 | v0.1.0 | sfx_stomach | sfx | 1.0s loop | Stomach growling, hunger warning at <10% | assets/audio/stomach.wav | deferred |
+| 38 | v0.1.0 | sfx_footstep | sfx | 0.2s | Light footstep, different variants for indoor/outdoor | assets/audio/footstep.wav | deferred |
 
 ## Visual Asset Contract
 
@@ -126,18 +126,18 @@ Visual prompt language lives in `STYLE.md`.
 
 | # | Tag | Name | Type | Duration | File Path | Status |
 |---|-----|------|------|----------|-----------|--------|
-| 1 | v0.1.0 | sfx_pickup | sfx | 0.5s | assets/audio/pickup.wav | MISSING |
-| 2 | v0.1.0 | sfx_inventory_open | sfx | 0.3s | assets/audio/inventory_open.wav | MISSING |
-| 3 | v0.1.0 | sfx_inventory_close | sfx | 0.3s | assets/audio/inventory_close.wav | MISSING |
-| 4 | v0.1.0 | sfx_eat | sfx | 0.5s | assets/audio/eat.wav | MISSING |
-| 5 | v0.1.0 | sfx_drink | sfx | 0.5s | assets/audio/drink.wav | MISSING |
-| 6 | v0.1.0 | sfx_dialogue_popup | sfx | 0.2s | assets/audio/dialogue_popup.wav | MISSING |
-| 7 | v0.1.0 | sfx_heartbeat | sfx | 1.0s loop | assets/audio/heartbeat.wav | MISSING |
-| 8 | v0.1.0 | sfx_death | sfx | 2.0s | assets/audio/death.wav | MISSING |
-| 9 | v0.1.0 | sfx_level_up | sfx | 1.5s | assets/audio/level_up.wav | MISSING |
-| 10 | v0.1.0 | sfx_ui_click | sfx | 0.1s | assets/audio/ui_click.wav | MISSING |
-| 11 | v0.1.0 | sfx_stomach | sfx | 1.0s loop | assets/audio/stomach.wav | MISSING |
-| 12 | v0.1.0 | sfx_footstep | sfx | 0.2s | assets/audio/footstep.wav | MISSING |
+| 1 | v0.1.0 | sfx_pickup | sfx | 0.5s | assets/audio/pickup.wav | deferred |
+| 2 | v0.1.0 | sfx_inventory_open | sfx | 0.3s | assets/audio/inventory_open.wav | deferred |
+| 3 | v0.1.0 | sfx_inventory_close | sfx | 0.3s | assets/audio/inventory_close.wav | deferred |
+| 4 | v0.1.0 | sfx_eat | sfx | 0.5s | assets/audio/eat.wav | deferred |
+| 5 | v0.1.0 | sfx_drink | sfx | 0.5s | assets/audio/drink.wav | deferred |
+| 6 | v0.1.0 | sfx_dialogue_popup | sfx | 0.2s | assets/audio/dialogue_popup.wav | deferred |
+| 7 | v0.1.0 | sfx_heartbeat | sfx | 1.0s loop | assets/audio/heartbeat.wav | deferred |
+| 8 | v0.1.0 | sfx_death | sfx | 2.0s | assets/audio/death.wav | deferred |
+| 9 | v0.1.0 | sfx_level_up | sfx | 1.5s | assets/audio/level_up.wav | deferred |
+| 10 | v0.1.0 | sfx_ui_click | sfx | 0.1s | assets/audio/ui_click.wav | deferred |
+| 11 | v0.1.0 | sfx_stomach | sfx | 1.0s loop | assets/audio/stomach.wav | deferred |
+| 12 | v0.1.0 | sfx_footstep | sfx | 0.2s | assets/audio/footstep.wav | deferred |
 
 ## Budget Tracking
 
