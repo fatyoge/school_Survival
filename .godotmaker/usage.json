@@ -5,10 +5,80 @@
     "totalOutputTokens": 0,
     "totalCacheCreationTokens": 0,
     "totalCacheReadTokens": 0,
-    "durationMs": 5.421200000000681,
-    "runCount": 1
+    "durationMs": 23736997.9697,
+    "runCount": 3
   },
   "recentRuns": [
+    {
+      "startedAt": "2026-06-09T12:51:03.926Z",
+      "endedAt": "2026-06-09T12:54:36.862Z",
+      "durationMs": 212930.5125,
+      "totals": {
+        "perModel": {},
+        "totalInputTokens": 0,
+        "totalOutputTokens": 0,
+        "totalCacheCreationTokens": 0,
+        "totalCacheReadTokens": 0
+      },
+      "finalState": "asset",
+      "states": {
+        "asset": {
+          "durationMs": 212930.5125,
+          "totals": {
+            "perModel": {},
+            "totalInputTokens": 0,
+            "totalOutputTokens": 0,
+            "totalCacheCreationTokens": 0,
+            "totalCacheReadTokens": 0
+          },
+          "subagentCount": 0,
+          "compactionCount": 0
+        }
+      },
+      "subagentCount": 0,
+      "compactionCount": 0
+    },
+    {
+      "startedAt": "2026-06-09T05:40:37.721Z",
+      "endedAt": "2026-06-09T12:12:41.800Z",
+      "durationMs": 23524062.036000002,
+      "totals": {
+        "perModel": {},
+        "totalInputTokens": 0,
+        "totalOutputTokens": 0,
+        "totalCacheCreationTokens": 0,
+        "totalCacheReadTokens": 0
+      },
+      "finalState": "asset",
+      "states": {
+        "gdd": {
+          "durationMs": 23519644.634600002,
+          "totals": {
+            "perModel": {},
+            "totalInputTokens": 0,
+            "totalOutputTokens": 0,
+            "totalCacheCreationTokens": 0,
+            "totalCacheReadTokens": 0
+          },
+          "subagentCount": 0,
+          "compactionCount": 0
+        },
+        "asset": {
+          "durationMs": 4417.401399999857,
+          "totals": {
+            "perModel": {},
+            "totalInputTokens": 0,
+            "totalOutputTokens": 0,
+            "totalCacheCreationTokens": 0,
+            "totalCacheReadTokens": 0
+          },
+          "subagentCount": 0,
+          "compactionCount": 0
+        }
+      },
+      "subagentCount": 0,
+      "compactionCount": 0
+    },
     {
       "startedAt": "2026-06-07T09:54:08.433Z",
       "endedAt": "2026-06-07T09:54:08.438Z",
